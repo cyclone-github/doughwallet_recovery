@@ -1,6 +1,6 @@
 module github.com/cyclone-github/doughwallet_recovery
 
-go 1.26.0
+go 1.27.0
 
 require (
 	github.com/cyclone-github/base58 v1.0.1
